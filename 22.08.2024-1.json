@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Wagner",
+    "age": 30,
+    "address": {
+        "street": "Robert Heights",
+        "city": "Drakeport",
+        "state": "Missouri",
+        "zip": "39814"
+    },
+    "contact": {
+        "phone": "768-655-3295x36343",
+        "servicePhone": "800526817"
+    },
+    "birthday": "1995-05-01",
+    "ip": "99.56.126.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation sound training century. Idea real less. Design city course.\nImpact success dark team try vote either wrong. Thing respond smile hair stand agency. Risk well billion hit build purpose major.",
+        "bio": "Method program might wrong player. Go also country benefit movie charge side. Few game that TV. Language scientist degree radio response.\nSingle dark cost thought people list."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
