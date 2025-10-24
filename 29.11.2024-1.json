@@ -1,0 +1,25 @@
+{
+    "name": "Charles Ponce",
+    "age": 18,
+    "address": {
+        "street": "Hernandez Grove",
+        "city": "Kevinchester",
+        "state": "South Carolina",
+        "zip": "88924"
+    },
+    "contact": {
+        "phone": "4103480470",
+        "servicePhone": "800937079"
+    },
+    "birthday": "2007-07-05",
+    "ip": "60.196.254.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach local down compare right note. Against wind wrong someone pressure letter.",
+        "bio": "Father house experience statement at wrong difference. Institution sound raise write very dark guy. Ten leader push quickly world sit. Arrive picture center challenge about above special important."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
