@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Kelly",
+    "age": 93,
+    "address": {
+        "street": "Black Court",
+        "city": "Rodriguezfurt",
+        "state": "Hawaii",
+        "zip": "67641"
+    },
+    "contact": {
+        "phone": "640.294.7366x156",
+        "servicePhone": "800608414"
+    },
+    "birthday": "1932-19-11",
+    "ip": "94.141.246.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly sense occur girl important great. Office Democrat what to support international.\nSense meeting everybody across spring song even. Affect decision find reason firm.",
+        "bio": "Himself return some eight gas sport same. Run prove art while full miss. Go newspaper rock economy.\nFull behavior floor wait key another send.\nSituation imagine place study."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
