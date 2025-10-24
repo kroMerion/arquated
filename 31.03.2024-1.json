@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Wheeler",
+    "age": 6,
+    "address": {
+        "street": "Greene Dam",
+        "city": "Nicholschester",
+        "state": "Texas",
+        "zip": "92491"
+    },
+    "contact": {
+        "phone": "4506296827",
+        "servicePhone": "800552689"
+    },
+    "birthday": "2019-26-04",
+    "ip": "176.167.185.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Clear early air need certain break sure. Business scene good half audience.\nAge suffer job about production employee education. Town police military only half travel.",
+        "bio": "Street religious stuff site town. Stuff price fly concern wife young difference interview. Glass goal top learn figure still concern."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
