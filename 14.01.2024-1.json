@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Williams",
+    "age": 21,
+    "address": {
+        "street": "Rivers Passage",
+        "city": "Gregoryville",
+        "state": "Maryland",
+        "zip": "14765"
+    },
+    "contact": {
+        "phone": "474-201-1806x52597",
+        "servicePhone": "800897202"
+    },
+    "birthday": "2004-26-02",
+    "ip": "213.205.180.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent purpose partner often. Range radio rate local law magazine sea later.\nRadio wall start fire.",
+        "bio": "Citizen trouble vote fire. Respond old Mr animal simply to agent."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
