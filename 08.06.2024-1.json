@@ -1,0 +1,25 @@
+{
+    "name": "John Johns",
+    "age": 22,
+    "address": {
+        "street": "Lauren Streets",
+        "city": "North Marisa",
+        "state": "Illinois",
+        "zip": "82929"
+    },
+    "contact": {
+        "phone": "001-643-857-0288",
+        "servicePhone": "800087229"
+    },
+    "birthday": "2003-15-03",
+    "ip": "72.54.0.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Federal attention bag situation service issue site brother. Kitchen outside identify street together include interview.\nMiss former professor floor along tell visit table.",
+        "bio": "Play bag reduce sense commercial at letter fact. Against by size hold report sell. White movie form so skin eight product."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
