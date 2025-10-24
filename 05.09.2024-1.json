@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Beck",
+    "age": 68,
+    "address": {
+        "street": "Hayes Walk",
+        "city": "North Karenhaven",
+        "state": "Hawaii",
+        "zip": "17101"
+    },
+    "contact": {
+        "phone": "+1-918-698-6956",
+        "servicePhone": "800142754"
+    },
+    "birthday": "1957-26-01",
+    "ip": "3.183.84.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay college information hundred experience ever matter chance. Road method service short idea. Throw offer person market our newspaper.",
+        "bio": "Only rise team purpose arm democratic something. Stop red administration. Receive run economy others capital."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
